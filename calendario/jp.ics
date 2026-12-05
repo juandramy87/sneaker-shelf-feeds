@@ -1,0 +1,194 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases JP
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IR1944102-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:ナイキ エア マックス 95 ビッグバブル (IR1944-102)
+DESCRIPTION:25520 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-ma
+ x-95-big-bubble-sport-green-and-safety-orange-2
+URL:https://www.nike.com/jp/launch/t/air-max-95-big-bubble-sport-green-and
+ -safety-orange-2
+END:VEVENT
+BEGIN:VEVENT
+UID:IQ7317001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:ナイキ オボロ · ウィメンズシューズ (IQ7317-001)
+DESCRIPTION:27500 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/ovolo-
+ metallic-silver-and-black
+URL:https://www.nike.com/jp/launch/t/ovolo-metallic-silver-and-black
+END:VEVENT
+BEGIN:VEVENT
+UID:IQ7315001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:ナイキ オボロ · シューズ (IQ7315-001)
+DESCRIPTION:27500 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/ovolo-
+ black
+URL:https://www.nike.com/jp/launch/t/ovolo-black
+END:VEVENT
+BEGIN:VEVENT
+UID:IU0734001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261205T000000Z
+DTEND:20261205T003000Z
+SUMMARY:エア ジョーダン 5 レトロ x ソールフライ (IU0734-001)
+DESCRIPTION:34650 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-5-retro-og-solefly-anthracite-and-aurora-green
+URL:https://www.nike.com/jp/launch/t/air-jordan-5-retro-og-solefly-anthrac
+ ite-and-aurora-green
+END:VEVENT
+BEGIN:VEVENT
+UID:HJ6779002-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:エア ジョーダン 10 レトロ "Sacramento" (HJ6779-002)
+DESCRIPTION:29700 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-10-black-and-dark-concord
+URL:https://www.nike.com/jp/launch/t/air-jordan-10-black-and-dark-concord
+END:VEVENT
+BEGIN:VEVENT
+UID:IU7852300-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261208T000000Z
+DTEND:20261208T003000Z
+SUMMARY:ナイキSB ポール ロドリゲス ズーム エア LOW (IU7852-300)
+DESCRIPTION:20020 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/nike-s
+ b-paul-rodriguez-zoom-air-low-paisaboys-imperial-blue-and-varsity-red
+URL:https://www.nike.com/jp/launch/t/nike-sb-paul-rodriguez-zoom-air-low-p
+ aisaboys-imperial-blue-and-varsity-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IV7715400-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261208T000000Z
+DTEND:20261208T003000Z
+SUMMARY:ナイキ リフト 2 スエード (IV7715-400)
+DESCRIPTION:17050 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/women-
+ s-rift-2-suede-armory-navy
+URL:https://www.nike.com/jp/launch/t/women-s-rift-2-suede-armory-navy
+END:VEVENT
+BEGIN:VEVENT
+UID:IQ8161001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:Nike クライオショット マーキュリアル ヴェイパー 1 OG (IQ8161-001)
+DESCRIPTION:29700 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/cryosh
+ ot-mercurial-chrome-02-og-chrome-and-hot-lime-1
+URL:https://www.nike.com/jp/launch/t/cryoshot-mercurial-chrome-02-og-chrom
+ e-and-hot-lime-1
+END:VEVENT
+BEGIN:VEVENT
+UID:IR0121001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:ボメロ プラス SP x GYAKUSOU (IR0121-001)
+DESCRIPTION:25300 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/vomero
+ -plus-sp-gyakusou-black-and-natural
+URL:https://www.nike.com/jp/launch/t/vomero-plus-sp-gyakusou-black-and-nat
+ ural
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ1246100-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:エア ズーム アルファフライ ネクスト％ 4 x Gyakusou (IZ1246-100)
+DESCRIPTION:39600 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-zo
+ om-alphafly-next-4-gyakusou-sequoia-and-sail
+URL:https://www.nike.com/jp/launch/t/air-zoom-alphafly-next-4-gyakusou-seq
+ uoia-and-sail
+END:VEVENT
+BEGIN:VEVENT
+UID:CT8012900-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261212T000000Z
+DTEND:20261212T003000Z
+SUMMARY:エア ジョーダン 11 レトロ (CT8012-900)
+DESCRIPTION:35200 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378038900-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261212T000000Z
+DTEND:20261212T003000Z
+SUMMARY:エア ジョーダン 11 レトロ "Space Jam" (378038-900)
+DESCRIPTION:28600 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378039900-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261212T000000Z
+DTEND:20261212T003000Z
+SUMMARY:ジョーダン 11 レトロ "Space Jam" · リトルキッズシューズ (378039-900)
+DESCRIPTION:14850 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378040900-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART:20261212T000000Z
+DTEND:20261212T003000Z
+SUMMARY:ジョーダン 11 レトロ "Space Jam" · ベビーシューズ (378040-900)
+DESCRIPTION:11550 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:IO7943600-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Book 2 "Christmas" (IO7943-600)
+DESCRIPTION:Bright Crimson/Black-Electric Green\n155 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA4289300-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Caitlin 1 "Christmas" (JA4289-300)
+DESCRIPTION:Electric Green/Bright Crimson-Black-Metallic Silver\n140 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ9936001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike KD 19 "Lightning Bolt" (IZ9936-001)
+DESCRIPTION:Off-Noir/Treeline-Stadium Green-Life Lime\n155 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0123700-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Hypervenom Phantom RGN “Volt Glow” (IX0123-700)
+DESCRIPTION:Volt Glow/Black\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IO6261001-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Nike Kobe 6 Protro “Coals” (IO6261-001)
+DESCRIPTION:Black/Purple Venom-Venom Green\n190 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JV0522900-jp@sneakershelf
+DTSTAMP:20261205T104831Z
+DTSTART;VALUE=DATE:20270731
+SUMMARY:Nike Book 3 “WNBA ASW” (JV0522-900)
+DESCRIPTION:White/Metallic Silver
+END:VEVENT
+END:VCALENDAR

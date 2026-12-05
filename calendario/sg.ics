@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases SG
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IR1944102-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:Nike Air Max 95 Big Bubble (IR1944-102)
+DESCRIPTION:269 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-max-
+ 95-big-bubble-sport-green-and-safety-orange-2
+URL:https://www.nike.com/sg/launch/t/air-max-95-big-bubble-sport-green-and
+ -safety-orange-2
+END:VEVENT
+BEGIN:VEVENT
+UID:IU0734001-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:Air Jordan 5 Retro x Solefly (IU0734-001)
+DESCRIPTION:319 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-5-retro-og-solefly-anthracite-and-aurora-green
+URL:https://www.nike.com/sg/launch/t/air-jordan-5-retro-og-solefly-anthrac
+ ite-and-aurora-green
+END:VEVENT
+BEGIN:VEVENT
+UID:HJ6779002-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:Air Jordan 10 Retro 'Sacramento' (HJ6779-002)
+DESCRIPTION:289 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-10-black-and-dark-concord
+URL:https://www.nike.com/sg/launch/t/air-jordan-10-black-and-dark-concord
+END:VEVENT
+BEGIN:VEVENT
+UID:IU7852300-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261208T040000Z
+DTEND:20261208T043000Z
+SUMMARY:Nike SB Paul Rodriguez Air Zoom Low (IU7852-300)
+DESCRIPTION:199 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/nike-sb-
+ paul-rodriguez-zoom-air-low-paisaboys-imperial-blue-and-varsity-red
+URL:https://www.nike.com/sg/launch/t/nike-sb-paul-rodriguez-zoom-air-low-p
+ aisaboys-imperial-blue-and-varsity-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IV5466600-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261210T040000Z
+DTEND:20261210T043000Z
+SUMMARY:Kobe IX Low (IV5466-600)
+DESCRIPTION:169 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/older-ki
+ ds-kobe-9-em-low-protro-laser-crimson-and-obsidian
+URL:https://www.nike.com/sg/launch/t/older-kids-kobe-9-em-low-protro-laser
+ -crimson-and-obsidian
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ1246100-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261211T040000Z
+DTEND:20261211T043000Z
+SUMMARY:Air Zoom Alphafly Next% 4 x Gyakusou (IZ1246-100)
+DESCRIPTION:399 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-zoom
+ -alphafly-next-4-gyakusou-sequoia-and-sail
+URL:https://www.nike.com/sg/launch/t/air-zoom-alphafly-next-4-gyakusou-seq
+ uoia-and-sail
+END:VEVENT
+BEGIN:VEVENT
+UID:IR0121001-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261211T040000Z
+DTEND:20261211T043000Z
+SUMMARY:Vomero Plus SP x Gyakusou (IR0121-001)
+DESCRIPTION:265 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/vomero-p
+ lus-sp-gyakusou-black-and-natural
+URL:https://www.nike.com/sg/launch/t/vomero-plus-sp-gyakusou-black-and-nat
+ ural
+END:VEVENT
+BEGIN:VEVENT
+UID:CT8012900-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261212T020000Z
+DTEND:20261212T023000Z
+SUMMARY:Air Jordan 11 Retro (CT8012-900)
+DESCRIPTION:309 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378038900-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261212T020000Z
+DTEND:20261212T023000Z
+SUMMARY:Air Jordan 11 Retro 'Space Jam' (378038-900)
+DESCRIPTION:259 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378039900-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261212T020000Z
+DTEND:20261212T023000Z
+SUMMARY:Jordan 11 Retro 'Space Jam' · Younger Kids' Shoes (378039-900)
+DESCRIPTION:139 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378040900-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261212T020000Z
+DTEND:20261212T023000Z
+SUMMARY:Jordan 11 Retro 'Space Jam' · Baby & Toddler Shoes (378040-900)
+DESCRIPTION:115 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:IW1290001-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART:20261218T040000Z
+DTEND:20261218T043000Z
+SUMMARY:Nike Air Max 1 Low Poly (IW1290-001)
+DESCRIPTION:239 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/nike-tek
+ ken-air-max-1-low-poly-king
+URL:https://www.nike.com/sg/launch/t/nike-tekken-air-max-1-low-poly-king
+END:VEVENT
+BEGIN:VEVENT
+UID:IO7943600-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Book 2 "Christmas" (IO7943-600)
+DESCRIPTION:Bright Crimson/Black-Electric Green\n155 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA4289300-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Caitlin 1 "Christmas" (JA4289-300)
+DESCRIPTION:Electric Green/Bright Crimson-Black-Metallic Silver\n140 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ9936001-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike KD 19 "Lightning Bolt" (IZ9936-001)
+DESCRIPTION:Off-Noir/Treeline-Stadium Green-Life Lime\n155 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0123700-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Hypervenom Phantom RGN “Volt Glow” (IX0123-700)
+DESCRIPTION:Volt Glow/Black\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IO6261001-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Nike Kobe 6 Protro “Coals” (IO6261-001)
+DESCRIPTION:Black/Purple Venom-Venom Green\n190 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JV0522900-sg@sneakershelf
+DTSTAMP:20261205T104834Z
+DTSTART;VALUE=DATE:20270731
+SUMMARY:Nike Book 3 “WNBA ASW” (JV0522-900)
+DESCRIPTION:White/Metallic Silver
+END:VEVENT
+END:VCALENDAR

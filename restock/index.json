@@ -1,0 +1,26 @@
+{
+ "actualizado": "2026-12-05T13:47:50.338Z",
+ "modelos": 70,
+ "grupos": {
+  "EU": {
+   "consultados": 54,
+   "errores": 0,
+   "eventos72h": 21
+  },
+  "US": {
+   "consultados": 68,
+   "errores": 0,
+   "eventos72h": 41
+  },
+  "JP": {
+   "consultados": 51,
+   "errores": 0,
+   "eventos72h": 12
+  },
+  "CN": {
+   "consultados": 36,
+   "errores": 0,
+   "eventos72h": 13
+  }
+ }
+}
