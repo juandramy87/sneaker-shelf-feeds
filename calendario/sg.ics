@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases SG
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IZ1246100-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261211T040000Z
+DTEND:20261211T043000Z
+SUMMARY:Nike Alphafly 4 x Gyakusou (IZ1246-100)
+DESCRIPTION:399 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-zoom
+ -alphafly-next-4-gyakusou-sequoia-and-sail
+URL:https://www.nike.com/sg/launch/t/air-zoom-alphafly-next-4-gyakusou-seq
+ uoia-and-sail
+END:VEVENT
+BEGIN:VEVENT
+UID:IH7959400-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261211T040000Z
+DTEND:20261211T043000Z
+SUMMARY:Air Jordan 3 x Levi's® 'Indigo and Gym Red' (IH7959-400)
+DESCRIPTION:319 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-3-levis-indigo-and-gym-red
+URL:https://www.nike.com/sg/launch/t/air-jordan-3-levis-indigo-and-gym-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IR0914400-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261211T040000Z
+DTEND:20261211T043000Z
+SUMMARY:Air Jordan 3 x Levi's® 'Black and White' (IR0914-400)
+DESCRIPTION:319 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-3-levis-black-and-white
+URL:https://www.nike.com/sg/launch/t/air-jordan-3-levis-black-and-white
+END:VEVENT
+BEGIN:VEVENT
+UID:IR0121001-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Vomero Plus SP x Gyakusou (IR0121-001)
+DESCRIPTION:265 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/vomero-p
+ lus-sp-gyakusou-black-and-natural
+URL:https://www.nike.com/sg/launch/t/vomero-plus-sp-gyakusou-black-and-nat
+ ural
+END:VEVENT
+BEGIN:VEVENT
+UID:U990BK7-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:New Balance Made in USA 990v7 "Black Cement" (U990BK7)
+DESCRIPTION:Black Cement/Black-Light Arctic Grey\n200 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:KK2888-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIRGINIA Adistar Jellyfish by Pharrell Williams (KK2888)
+DESCRIPTION:Brown/Green\, Brown/Yellow\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:KK2889-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIRGINIA Adistar Jellyfish by Pharrell Williams (KK2889)
+DESCRIPTION:Brown/Green\, Brown/Yellow\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:U204V2JP-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:atmos Pink x New Balance 204V "Dolly Dot" (U204V2JP)
+DESCRIPTION:Polka Dots/Black
+END:VEVENT
+BEGIN:VEVENT
+UID:185593DGRY-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (185593-DGRY)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1185593EARB-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (1185593-EARB)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1185593GCB-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (1185593-GCB)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:LA8170-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261212T010000Z
+DTEND:20261212T013000Z
+SUMMARY:NEIGHBORHOOD x adidas Superstar (LA8170)
+DESCRIPTION:N/A\n24.2 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:CT8012900-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Air Jordan 11 Retro OG 'Space Jam' (CT8012-900)
+DESCRIPTION:309 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378038900-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Air Jordan 11 Retro 'Space Jam' (378038-900)
+DESCRIPTION:259 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378039900-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Jordan 11 Retro 'Space Jam' · Younger Kids' Shoes (378039-900)
+DESCRIPTION:139 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378040900-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:Jordan 11 Retro 'Space Jam' · Baby & Toddler Shoes (378040-900)
+DESCRIPTION:115 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/sg/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5RNWEQ4-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5RNWEQ4)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5RNW07F-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5RNW07F)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5N5UW02-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5N5UW02)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IW9834600-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261216T040000Z
+DTEND:20261216T043000Z
+SUMMARY:Lil Yachty x Nike Us Force 1 Mid 'Forever I Love Atlanta' (IW9834-
+ 600)
+DESCRIPTION:209 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/lil-yach
+ ty-nike-us-force-1-mid-forever-i-love-atlanta-deep-royal-blue-and-team-sca
+ rlet
+URL:https://www.nike.com/sg/launch/t/lil-yachty-nike-us-force-1-mid-foreve
+ r-i-love-atlanta-deep-royal-blue-and-team-scarlet
+END:VEVENT
+BEGIN:VEVENT
+UID:IW1290001-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261218T040000Z
+DTEND:20261218T043000Z
+SUMMARY:Nike Air Max 1 Low Poly (IW1290-001)
+DESCRIPTION:239 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/nike-tek
+ ken-air-max-1-low-poly-king
+URL:https://www.nike.com/sg/launch/t/nike-tekken-air-max-1-low-poly-king
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B363-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:atmos x ASICS SportStyle GEL-TOKYO (1203B363)
+DESCRIPTION:Black\, Mocha\, Slate\, Dusted Brown\, Royal Blue\n24.97 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:HF7545003-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261219T020000Z
+DTEND:20261219T023000Z
+SUMMARY:Nike SB Air Max 95 (HF7545-003)
+DESCRIPTION:269 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/nike-sb-
+ air-max-95-kyle-wilson-black-and-dutch-green
+URL:https://www.nike.com/sg/launch/t/nike-sb-air-max-95-kyle-wilson-black-
+ and-dutch-green
+END:VEVENT
+BEGIN:VEVENT
+UID:HV0823001-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261219T020000Z
+DTEND:20261219T023000Z
+SUMMARY:Air Jordan 4 Retro (HV0823-001)
+DESCRIPTION:305 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/women-s-
+ air-jordan-4-pink-thunder
+URL:https://www.nike.com/sg/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4003001-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261219T020000Z
+DTEND:20261219T023000Z
+SUMMARY:Jordan 4 Retro OG · Younger Kids' Shoes (IV4003-001)
+DESCRIPTION:125 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/women-s-
+ air-jordan-4-pink-thunder
+URL:https://www.nike.com/sg/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4006001-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART:20261219T020000Z
+DTEND:20261219T023000Z
+SUMMARY:Jordan 4 Retro OG · Baby & Toddler Shoes (IV4006-001)
+DESCRIPTION:99 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/women-s-a
+ ir-jordan-4-pink-thunder
+URL:https://www.nike.com/sg/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:JA5336010-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Air VaporMax Plus "Just Do It" (JA5336-010)
+DESCRIPTION:Black/White-Volt\n220 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1981112-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” (JF1981-112
+ )
+DESCRIPTION:Multi-color
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1980660-sg@sneakershelf
+DTSTAMP:20261212T104950Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” (JF1980-660
+ )
+DESCRIPTION:Multi-color
+END:VEVENT
+END:VCALENDAR

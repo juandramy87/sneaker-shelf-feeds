@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases TR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:U990BK7-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:New Balance Made in USA 990v7 "Black Cement" (U990BK7)
+DESCRIPTION:Black Cement/Black-Light Arctic Grey\n200 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:KK2888-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIRGINIA Adistar Jellyfish by Pharrell Williams (KK2888)
+DESCRIPTION:Brown/Green\, Brown/Yellow\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:KK2889-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIRGINIA Adistar Jellyfish by Pharrell Williams (KK2889)
+DESCRIPTION:Brown/Green\, Brown/Yellow\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:U204V2JP-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:atmos Pink x New Balance 204V "Dolly Dot" (U204V2JP)
+DESCRIPTION:Polka Dots/Black
+END:VEVENT
+BEGIN:VEVENT
+UID:185593DGRY-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (185593-DGRY)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1185593EARB-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (1185593-EARB)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1185593GCB-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (1185593-GCB)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:CT8012900-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART:20261212T110000Z
+DTEND:20261212T113000Z
+SUMMARY:Air Jordan 11 Retro OG "Space Jam" (CT8012-900)
+DESCRIPTION:12999 TRY\nNike SNKRS: https://www.nike.com/tr/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/tr/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378038900-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART:20261212T110000Z
+DTEND:20261212T113000Z
+SUMMARY:Air Jordan 11 Retro "Space Jam" (378038-900)
+DESCRIPTION:10999 TRY\nNike SNKRS: https://www.nike.com/tr/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/tr/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378039900-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART:20261212T110000Z
+DTEND:20261212T113000Z
+SUMMARY:Jordan 11 Retro "Space Jam" · Küçük Çocuk Ayakkabısı (378039-900)
+DESCRIPTION:6199 TRY\nNike SNKRS: https://www.nike.com/tr/launch/t/air-jor
+ dan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/tr/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378040900-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART:20261212T110000Z
+DTEND:20261212T113000Z
+SUMMARY:Jordan 11 Retro "Space Jam" · Bebek Ayakkabısı (378040-900)
+DESCRIPTION:4999 TRY\nNike SNKRS: https://www.nike.com/tr/launch/t/air-jor
+ dan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/tr/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:HJ6779002-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART:20261212T110000Z
+DTEND:20261212T113000Z
+SUMMARY:Air Jordan 10 Retro "Sacramento" (HJ6779-002)
+DESCRIPTION:12999 TRY\nNike SNKRS: https://www.nike.com/tr/launch/t/air-jo
+ rdan-10-black-and-dark-concord-snkrs
+URL:https://www.nike.com/tr/launch/t/air-jordan-10-black-and-dark-concord-
+ snkrs
+END:VEVENT
+BEGIN:VEVENT
+UID:LA8170-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:NEIGHBORHOOD x adidas Originals SSTR N 2026 (LA8170)
+DESCRIPTION:Core Black\n24.2 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5RNWEQ4-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5RNWEQ4)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5RNW07F-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5RNW07F)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5N5UW02-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5N5UW02)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B363-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:atmos x ASICS SportStyle GEL-TOKYO (1203B363)
+DESCRIPTION:Black\, Mocha\, Slate\, Dusted Brown\, Royal Blue\n24.97 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA5336010-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Air VaporMax Plus "Just Do It" (JA5336-010)
+DESCRIPTION:Black/White-Volt\n220 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1981112-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” (JF1981-112
+ )
+DESCRIPTION:Multi-color
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1980660-tr@sneakershelf
+DTSTAMP:20261212T104945Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” (JF1980-660
+ )
+DESCRIPTION:Multi-color
+END:VEVENT
+END:VCALENDAR

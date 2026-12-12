@@ -1,0 +1,262 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases JP
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IQ8161001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:Nike クライオショット マーキュリアル ヴェイパー 1 OG (IQ8161-001)
+DESCRIPTION:29700 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/cryosh
+ ot-mercurial-chrome-02-og-chrome-and-hot-lime-1
+URL:https://www.nike.com/jp/launch/t/cryoshot-mercurial-chrome-02-og-chrom
+ e-and-hot-lime-1
+END:VEVENT
+BEGIN:VEVENT
+UID:IR0121001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:ボメロ プラス SP x GYAKUSOU (IR0121-001)
+DESCRIPTION:25300 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/vomero
+ -plus-sp-gyakusou-black-and-natural
+URL:https://www.nike.com/jp/launch/t/vomero-plus-sp-gyakusou-black-and-nat
+ ural
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ1246100-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:ナイキ アルファフライ 4 x Gyakusou (IZ1246-100)
+DESCRIPTION:39600 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-zo
+ om-alphafly-next-4-gyakusou-sequoia-and-sail
+URL:https://www.nike.com/jp/launch/t/air-zoom-alphafly-next-4-gyakusou-seq
+ uoia-and-sail
+END:VEVENT
+BEGIN:VEVENT
+UID:U990BK7-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:New Balance Made in USA 990v7 "Black Cement" (U990BK7)
+DESCRIPTION:Black Cement/Black-Light Arctic Grey\n200 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:KK2888-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIRGINIA Adistar Jellyfish by Pharrell Williams (KK2888)
+DESCRIPTION:Brown/Green\, Brown/Yellow\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:KK2889-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:VIRGINIA Adistar Jellyfish by Pharrell Williams (KK2889)
+DESCRIPTION:Brown/Green\, Brown/Yellow\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:U204V2JP-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:atmos Pink x New Balance 204V "Dolly Dot" (U204V2JP)
+DESCRIPTION:Polka Dots/Black
+END:VEVENT
+BEGIN:VEVENT
+UID:185593DGRY-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (185593-DGRY)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1185593EARB-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (1185593-EARB)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1185593GCB-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:66°North x HOKA Tor Ultra Lo (1185593-GCB)
+DESCRIPTION:“Dark Grey\,” “Earth Brown\,” “Glacier Blue”\n240 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:LA8170-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261212T010000Z
+DTEND:20261212T013000Z
+SUMMARY:NEIGHBORHOOD x adidas Superstar (LA8170)
+DESCRIPTION:N/A\n24.2 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:CT8012900-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:エア ジョーダン 11 レトロ OG "Space Jam" (CT8012-900)
+DESCRIPTION:35200 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378038900-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:エア ジョーダン 11 レトロ "Space Jam" (378038-900)
+DESCRIPTION:28600 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378039900-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:ジョーダン 11 レトロ "Space Jam" · リトルキッズシューズ (378039-900)
+DESCRIPTION:14850 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:378040900-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:ジョーダン 11 レトロ "Space Jam" · ベビーシューズ (378040-900)
+DESCRIPTION:11550 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-11-retro-og-space-jam-black-and-varsity-royal
+URL:https://www.nike.com/jp/launch/t/air-jordan-11-retro-og-space-jam-blac
+ k-and-varsity-royal
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5RNWEQ4-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5RNWEQ4)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5RNW07F-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5RNW07F)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:TB0A5N5UW02-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:fragment design x Timberland 6-Inch Boot “Black\,” fragment design
+  x Timberland 6-Inch Boot “Wheat\,” fragment design x Timberland 3-Eye Boa
+ t Shoe (TB0A5N5UW02)
+DESCRIPTION:Black/Black\, Wheat/Wheat\, Black/Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IW9834600-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261216T000000Z
+DTEND:20261216T003000Z
+SUMMARY:リル ヨッティ x ナイキ "Us" フォース 1 MID "Forever I Love Atlanta" (IW9834-600
+ )
+DESCRIPTION:21230 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/lil-ya
+ chty-nike-us-force-1-mid-forever-i-love-atlanta-deep-royal-blue-and-team-s
+ carlet
+URL:https://www.nike.com/jp/launch/t/lil-yachty-nike-us-force-1-mid-foreve
+ r-i-love-atlanta-deep-royal-blue-and-team-scarlet
+END:VEVENT
+BEGIN:VEVENT
+UID:IW1290001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261218T000000Z
+DTEND:20261218T003000Z
+SUMMARY:ナイキ エア マックス 1 LOW ポリ (IW1290-001)
+DESCRIPTION:22000 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/image
+URL:https://www.nike.com/jp/launch/t/image
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B363-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:atmos x ASICS SportStyle GEL-TOKYO (1203B363)
+DESCRIPTION:Black\, Mocha\, Slate\, Dusted Brown\, Royal Blue\n24.97 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:HV0823001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261219T000000Z
+DTEND:20261219T003000Z
+SUMMARY:エア ジョーダン 4 レトロ (HV0823-001)
+DESCRIPTION:32450 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/women-
+ s-air-jordan-4-pink-thunder
+URL:https://www.nike.com/jp/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4003001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261219T000000Z
+DTEND:20261219T003000Z
+SUMMARY:ジョーダン 4 レトロ OG · リトルキッズ シューズ (IV4003-001)
+DESCRIPTION:12650 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/women-
+ s-air-jordan-4-pink-thunder
+URL:https://www.nike.com/jp/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4006001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261219T000000Z
+DTEND:20261219T003000Z
+SUMMARY:ジョーダン 4 レトロ OG · ベビーシューズ (IV4006-001)
+DESCRIPTION:10450 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/women-
+ s-air-jordan-4-pink-thunder
+URL:https://www.nike.com/jp/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:JA5336010-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Air VaporMax Plus "Just Do It" (JA5336-010)
+DESCRIPTION:Black/White-Volt\n220 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IO6261001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261225T000000Z
+DTEND:20261225T003000Z
+SUMMARY:コービー 6 プロトロ (IO6261-001)
+DESCRIPTION:26950 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/kobe-6
+ -protro-black-and-venom-green
+URL:https://www.nike.com/jp/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:IV6307001-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART:20261225T000000Z
+DTEND:20261225T003000Z
+SUMMARY:コービー 6 (IV6307-001)
+DESCRIPTION:14850 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/kobe-6
+ -protro-black-and-venom-green
+URL:https://www.nike.com/jp/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1981112-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” (JF1981-112
+ )
+DESCRIPTION:Multi-color
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1980660-jp@sneakershelf
+DTSTAMP:20261212T104947Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY” (JF1980-660
+ )
+DESCRIPTION:Multi-color
+END:VEVENT
+END:VCALENDAR
