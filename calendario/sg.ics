@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases SG
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IW1290001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Nike Air Max 1 Low Poly (IW1290-001)
+DESCRIPTION:239 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/nike-tek
+ ken-air-max-1-low-poly-king
+URL:https://www.nike.com/sg/launch/t/nike-tekken-air-max-1-low-poly-king
+END:VEVENT
+BEGIN:VEVENT
+UID:1184850BKCA-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Hidden NY x UGG Tasman II\, Hardware Boot (1184850-BKCA)
+DESCRIPTION:Black/Green\, Black/Green
+END:VEVENT
+BEGIN:VEVENT
+UID:HF7545003-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:Nike SB Air Max 95 (HF7545-003)
+DESCRIPTION:Black/Stadium Green-Light Lemon Twist-Varsity Maize\n269 SGD\n
+ Nike SNKRS: https://www.nike.com/sg/launch/t/nike-sb-air-max-95-kyle-wilso
+ n-black-and-dutch-green
+URL:https://www.nike.com/sg/launch/t/nike-sb-air-max-95-kyle-wilson-black-
+ and-dutch-green
+END:VEVENT
+BEGIN:VEVENT
+UID:HV0823001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:Air Jordan 4 Retro 'Pink Thunder' (HV0823-001)
+DESCRIPTION:Black/White-Rust Pink\n305 SGD\nNike SNKRS: https://www.nike.c
+ om/sg/launch/t/women-s-air-jordan-4-pink-thunder
+URL:https://www.nike.com/sg/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4003001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:Jordan 4 Retro 'Pink Thunder' · Younger Kids' Shoes (IV4003-001)
+DESCRIPTION:125 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/women-s-
+ air-jordan-4-pink-thunder
+URL:https://www.nike.com/sg/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4006001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:Jordan 4 Retro 'Pink Thunder' · Baby & Toddler Shoes (IV4006-001)
+DESCRIPTION:99 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/women-s-a
+ ir-jordan-4-pink-thunder
+URL:https://www.nike.com/sg/launch/t/women-s-air-jordan-4-pink-thunder
+END:VEVENT
+BEGIN:VEVENT
+UID:LB3188-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:adidas Harden Vol. 11 “Year of the Goat” (LB3188)
+DESCRIPTION:Jade/Black-Red\n160 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:DM0029027-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Nike Air Max 90 "Doctor Doom" (DM0029-027)
+DESCRIPTION:Black/Metallic Gold-Challenge Red
+END:VEVENT
+BEGIN:VEVENT
+UID:FV4227401-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:Air Jordan 1 Element Low “Dark Obsidian” (FV4227-401)
+DESCRIPTION:Obsidian/Black-College/Navy-Silver\n205 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:MSNB18GX-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:Fugazi x New Balance Tokyo Design Studio Niobium C_1 (MSNB18GX)
+DESCRIPTION:Rifle Green/High Risk Red\n300 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:VN000V47Y43-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:FTP x OTW by Vans Crosspath XC (VN000V47Y43)
+DESCRIPTION:FTP Silver/Black\n170 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:U9904D8-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:JJJJound x New Balance 990v3 "Beige Suede" (U9904D8)
+DESCRIPTION:Beige/Black\n220 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX8479010-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:Air Jordan 8 Retro “Knicks” (IX8479-010)
+DESCRIPTION:Black/Safety Orange-Racer Blue\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IO6261001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART:20261225T040000Z
+DTEND:20261225T043000Z
+SUMMARY:Kobe 6 Protro (IO6261-001)
+DESCRIPTION:269 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/kobe-6-p
+ rotro-black-and-venom-green
+URL:https://www.nike.com/sg/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:IV6307001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART:20261225T040000Z
+DTEND:20261225T043000Z
+SUMMARY:Kobe 6 (IV6307-001)
+DESCRIPTION:169 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/kobe-6-p
+ rotro-black-and-venom-green
+URL:https://www.nike.com/sg/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:IX6373005-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:Air Jordan 1 Retro High OG “Antique Silver” (IX6373-005)
+DESCRIPTION:Black/Smoke Grey-White-Antique Silver\n185 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA3588200-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:Air Jordan 4 “Bin 23” (JA3588-200)
+DESCRIPTION:Fauna Brown/Baroque Brown-Muslin-Dark Oak\n355 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IQ8494900-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:Nike LeBron NXXT Gen by JuJu “Pearlized” (IQ8494-900)
+DESCRIPTION:Multi-Color/Black\n170 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0206001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Air Jordan 14 "Chartreuse" (IX0206-001)
+DESCRIPTION:Light Graphite/Chartreuse/Black/Metallic Silver\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:HV0823002-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Air Jordan 4 Retro “Spotlight” (HV0823-002)
+DESCRIPTION:Black/Metallic Silver-Metallic Silver-Black\n220 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JU4907100-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:PSG x Air Jordan 5 “Off White/Obsidian” (JU4907-100)
+DESCRIPTION:Off White/Obsidian-Sail-Deep Royal Blue\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ5628001-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:Nike Air Max 90 “Doctor Doom” (JJ5628-001)
+DESCRIPTION:Black/Dark Smoke Grey-True Red-Eggplant\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IU7420100-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Nike Kobe 10 Flyknit Elite Protro "Year of the Goat" (IU7420-100)
+DESCRIPTION:White/Laser Red-Antique Bronze\n230 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA7699300-sg@sneakershelf
+DTSTAMP:20261219T135025Z
+DTSTART;VALUE=DATE:20270305
+SUMMARY:Nike Air Griffey Max 1 "Seattle's Finest" (JA7699-300)
+DESCRIPTION:Multi-color\n180 USD
+END:VEVENT
+END:VCALENDAR
