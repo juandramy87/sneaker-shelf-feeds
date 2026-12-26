@@ -1,0 +1,799 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-26T08:50:38.666Z",
+ "paises": [
+  {
+   "pais": "us",
+   "nombre": "United States",
+   "total": 209
+  },
+  {
+   "pais": "ca",
+   "nombre": "Canada",
+   "total": 208
+  },
+  {
+   "pais": "mx",
+   "nombre": "México",
+   "total": 9
+  },
+  {
+   "pais": "gb",
+   "nombre": "United Kingdom",
+   "total": 81
+  },
+  {
+   "pais": "es",
+   "nombre": "España",
+   "total": 81
+  },
+  {
+   "pais": "fr",
+   "nombre": "France",
+   "total": 81
+  },
+  {
+   "pais": "de",
+   "nombre": "Deutschland",
+   "total": 81
+  },
+  {
+   "pais": "it",
+   "nombre": "Italia",
+   "total": 81
+  },
+  {
+   "pais": "pt",
+   "nombre": "Portugal",
+   "total": 81
+  },
+  {
+   "pais": "nl",
+   "nombre": "Nederland",
+   "total": 81
+  },
+  {
+   "pais": "be",
+   "nombre": "Belgique",
+   "total": 81
+  },
+  {
+   "pais": "pl",
+   "nombre": "Polska",
+   "total": 81
+  },
+  {
+   "pais": "se",
+   "nombre": "Sverige",
+   "total": 81
+  },
+  {
+   "pais": "tr",
+   "nombre": "Türkiye",
+   "total": 8
+  },
+  {
+   "pais": "jp",
+   "nombre": "日本",
+   "total": 17
+  },
+  {
+   "pais": "kr",
+   "nombre": "대한민국",
+   "total": 14
+  },
+  {
+   "pais": "sg",
+   "nombre": "Singapore",
+   "total": 14
+  },
+  {
+   "pais": "au",
+   "nombre": "Australia",
+   "total": 18
+  },
+  {
+   "pais": "cn",
+   "nombre": "中国",
+   "total": 8
+  }
+ ],
+ "fuentes": {
+  "fotos": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:25:06.139Z"
+  },
+  "hypebeast": {
+   "ok": true,
+   "elementos": 6,
+   "ultimo_ok": "2026-12-26T08:25:04.583Z"
+  },
+  "kicksfinder": {
+   "ok": true,
+   "elementos": 100,
+   "ultimo_ok": "2026-12-26T08:27:32.502Z",
+   "error": "kf-lista 1: sin respuesta (TimeoutError)"
+  },
+  "kicksfinder-fotos": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T05:25:18.137Z"
+  },
+  "lesitedelasneaker": {
+   "ok": false,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-25T17:29:43.619Z",
+   "error": "lsdls 1: boolean false is not iterable (cannot read property Symbol(Symbol.iterator))"
+  },
+  "limpiar": {
+   "ok": true,
+   "elementos": 236,
+   "ultimo_ok": "2026-12-25T23:24:32.788Z"
+  },
+  "nike-api": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:24:47.191Z"
+  },
+  "nike:au": {
+   "ok": true,
+   "elementos": 10,
+   "ultimo_ok": "2026-12-26T08:30:53.662Z"
+  },
+  "nike:be": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:38.353Z"
+  },
+  "nike:ca": {
+   "ok": true,
+   "elementos": 10,
+   "ultimo_ok": "2026-12-26T08:30:09.528Z"
+  },
+  "nike:co": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:30:13.231Z"
+  },
+  "nike:cr": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:30:21.352Z"
+  },
+  "nike:de": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:30.544Z"
+  },
+  "nike:es": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:26.241Z"
+  },
+  "nike:fr": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:28.604Z"
+  },
+  "nike:gb": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:23.522Z"
+  },
+  "nike:id": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:31:05.811Z"
+  },
+  "nike:it": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:32.502Z",
+   "error": "nike it: HTTP 500"
+  },
+  "nike:jp": {
+   "ok": true,
+   "elementos": 9,
+   "ultimo_ok": "2026-12-26T08:30:46.996Z"
+  },
+  "nike:kr": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:30:49.355Z"
+  },
+  "nike:mx": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T08:30:11.423Z"
+  },
+  "nike:my": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:31:01.286Z"
+  },
+  "nike:nl": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:36.395Z"
+  },
+  "nike:nz": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:30:55.470Z"
+  },
+  "nike:pe": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:30:15.414Z"
+  },
+  "nike:ph": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:30:59.330Z"
+  },
+  "nike:pl": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:40.288Z"
+  },
+  "nike:pt": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:34.455Z"
+  },
+  "nike:se": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:30:42.436Z"
+  },
+  "nike:sg": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:30:51.331Z"
+  },
+  "nike:th": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:31:03.694Z"
+  },
+  "nike:tr": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:30:44.747Z"
+  },
+  "nike:tw": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:30:57.379Z"
+  },
+  "nike:us": {
+   "ok": true,
+   "elementos": 14,
+   "ultimo_ok": "2026-12-26T08:30:06.981Z"
+  },
+  "nike:uy": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:30:17.584Z"
+  },
+  "planificar": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:36:37.290Z"
+  },
+  "rss:abc-mart-gs": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T08:31:34.048Z",
+   "error": "rss abc-mart-gs: HTTP 403"
+  },
+  "rss:basket4ballers": {
+   "ok": false,
+   "elementos": 0,
+   "ultimo_ok": "2026-11-27T09:57:25.362Z",
+   "error": "rss basket4ballers: no es un feed RSS/Atom/ICS"
+  },
+  "rss:chocale": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T08:31:48.088Z"
+  },
+  "rss:deadstock": {
+   "ok": true,
+   "elementos": 62,
+   "ultimo_ok": "2026-12-26T08:31:39.697Z",
+   "error": "rss deadstock: sin respuesta (TimeoutError)"
+  },
+  "rss:dropstore": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:31:55.226Z",
+   "error": "rss dropstore: HTTP 520"
+  },
+  "rss:hypebeast-kr": {
+   "ok": true,
+   "elementos": 2,
+   "ultimo_ok": "2026-12-26T08:31:26.699Z",
+   "error": "rss hypebeast-kr: sin respuesta (TimeoutError)"
+  },
+  "rss:justfreshkicks": {
+   "ok": true,
+   "elementos": 11,
+   "ultimo_ok": "2026-12-26T08:32:01.758Z"
+  },
+  "rss:moov": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:31:57.491Z",
+   "error": "rss moov: sin respuesta (TimeoutError)"
+  },
+  "rss:nicekicks": {
+   "ok": true,
+   "elementos": 53,
+   "ultimo_ok": "2026-12-26T08:32:03.563Z"
+  },
+  "rss:peru-retail": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:32:00.118Z",
+   "error": "rss peru-retail: sin respuesta (TimeoutError)"
+  },
+  "rss:shoesmaster": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:31:29.593Z",
+   "error": "rss shoesmaster: sin respuesta (TimeoutError)"
+  },
+  "rss:shoesmaster-news": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:31:31.528Z",
+   "error": "rss shoesmaster-news: sin respuesta (TimeoutError)"
+  },
+  "rss:sneakersbr": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:31:46.391Z",
+   "error": "rss sneakersbr: sin respuesta (TimeoutError)"
+  },
+  "rss:sneakershouts": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:32:05.268Z"
+  },
+  "rss:snkrempire": {
+   "ok": true,
+   "elementos": 46,
+   "ultimo_ok": "2026-12-26T08:31:41.716Z",
+   "error": "rss snkrempire: sin respuesta (TimeoutError)"
+  },
+  "rss:solesavy": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T08:32:07.204Z"
+  },
+  "rss:uptown-deluxe": {
+   "ok": true,
+   "elementos": 15,
+   "ultimo_ok": "2026-12-26T08:31:37.094Z",
+   "error": "rss uptown-deluxe: sin respuesta (TimeoutError)"
+  },
+  "sbd": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T08:27:36.752Z",
+   "error": "sbd 14: sin respuesta (TimeoutError)"
+  },
+  "seguimiento": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-25T23:54:25.200Z"
+  },
+  "shopify-moneda": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-20T00:06:51.044Z",
+   "error": "shopify-moneda havenshop.com: HTTP 404"
+  },
+  "shopify:a-ma-maniere.com": {
+   "ok": true,
+   "elementos": 12,
+   "ultimo_ok": "2026-12-26T08:02:25.281Z",
+   "error": "shopify a-ma-maniere.com: HTTP 429"
+  },
+  "shopify:antonia.it": {
+   "ok": true,
+   "elementos": 18,
+   "ultimo_ok": "2026-12-26T07:58:53.113Z",
+   "error": "shopify antonia.it: HTTP 429"
+  },
+  "shopify:asphaltgold.com:raffles": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T07:57:29.033Z",
+   "error": "shopify asphaltgold.com:raffles: HTTP 429"
+  },
+  "shopify:asphaltgold.com:sneaker-releases": {
+   "ok": true,
+   "elementos": 6,
+   "ultimo_ok": "2026-12-26T07:57:41.098Z",
+   "error": "shopify asphaltgold.com:sneaker-releases: HTTP 429"
+  },
+  "shopify:bdgastore.com": {
+   "ok": true,
+   "elementos": 10,
+   "ultimo_ok": "2026-12-26T08:02:49.303Z",
+   "error": "shopify bdgastore.com: HTTP 429"
+  },
+  "shopify:blendsus.com": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T08:02:37.284Z",
+   "error": "shopify blendsus.com: HTTP 429"
+  },
+  "shopify:bold.cl:lanzamientos": {
+   "ok": true,
+   "elementos": 34,
+   "ultimo_ok": "2026-12-26T07:59:41.206Z",
+   "error": "shopify bold.cl:lanzamientos: HTTP 429"
+  },
+  "shopify:bowsandarrowsberkeley.com:new-releases": {
+   "ok": true,
+   "elementos": 50,
+   "ultimo_ok": "2026-12-26T08:03:01.323Z",
+   "error": "shopify bowsandarrowsberkeley.com:new-releases: HTTP 429"
+  },
+  "shopify:ca.kith.com:drawings": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:00:53.035Z",
+   "error": "shopify ca.kith.com:drawings: HTTP 429"
+  },
+  "shopify:capsuletoronto.com": {
+   "ok": true,
+   "elementos": 41,
+   "ultimo_ok": "2026-12-26T08:00:17.299Z",
+   "error": "shopify capsuletoronto.com: HTTP 429"
+  },
+  "shopify:cncpts.com": {
+   "ok": true,
+   "elementos": 5,
+   "ultimo_ok": "2026-12-26T08:03:13.268Z",
+   "error": "shopify cncpts.com: HTTP 429"
+  },
+  "shopify:corporategotem.com": {
+   "ok": true,
+   "elementos": 16,
+   "ultimo_ok": "2026-12-26T08:03:25.332Z",
+   "error": "shopify corporategotem.com: HTTP 429"
+  },
+  "shopify:courtsidesneakers.com:new-releases": {
+   "ok": true,
+   "elementos": 23,
+   "ultimo_ok": "2026-12-26T08:03:37.381Z",
+   "error": "shopify courtsidesneakers.com:new-releases: HTTP 429"
+  },
+  "shopify:crepdogcrew.com:dropped-now": {
+   "ok": true,
+   "elementos": 46,
+   "ultimo_ok": "2026-12-26T07:55:17.308Z",
+   "error": "shopify crepdogcrew.com:dropped-now: HTTP 429"
+  },
+  "shopify:culturekings.com.au": {
+   "ok": true,
+   "elementos": 4,
+   "ultimo_ok": "2026-12-26T07:54:29.231Z",
+   "error": "shopify culturekings.com.au: HTTP 429"
+  },
+  "shopify:deadstock.ca": {
+   "ok": true,
+   "elementos": 18,
+   "ultimo_ok": "2026-12-26T08:01:05.158Z",
+   "error": "shopify deadstock.ca: HTTP 429"
+  },
+  "shopify:dtlr.com": {
+   "ok": true,
+   "elementos": 33,
+   "ultimo_ok": "2026-12-26T08:03:49.270Z",
+   "error": "shopify dtlr.com: HTTP 429"
+  },
+  "shopify:en.afew-store.com:sneaker-releases": {
+   "ok": true,
+   "elementos": 27,
+   "ultimo_ok": "2026-12-26T07:57:17.147Z",
+   "error": "shopify en.afew-store.com:sneaker-releases: HTTP 429"
+  },
+  "shopify:endclothing.com:launches": {
+   "ok": true,
+   "elementos": 39,
+   "ultimo_ok": "2026-12-26T07:58:41.195Z",
+   "error": "shopify endclothing.com:launches: HTTP 429"
+  },
+  "shopify:extrabutterny.com:release-draws": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:04:01.165Z",
+   "error": "shopify extrabutterny.com:release-draws: HTTP 429"
+  },
+  "shopify:feature.com:featured-releases": {
+   "ok": true,
+   "elementos": 40,
+   "ultimo_ok": "2026-12-26T08:04:13.446Z",
+   "error": "shopify feature.com:featured-releases: HTTP 429"
+  },
+  "shopify:footdistrict.com:drops": {
+   "ok": true,
+   "elementos": 2,
+   "ultimo_ok": "2026-12-26T07:58:29.127Z",
+   "error": "shopify footdistrict.com:drops: HTTP 429"
+  },
+  "shopify:havenshop.com": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:00:29.102Z"
+  },
+  "shopify:highsandlows.net.au": {
+   "ok": true,
+   "elementos": 18,
+   "ultimo_ok": "2026-12-26T07:54:41.249Z",
+   "error": "shopify highsandlows.net.au: HTTP 429"
+  },
+  "shopify:hype.com.co:lanzamientos": {
+   "ok": true,
+   "elementos": 43,
+   "ultimo_ok": "2026-12-26T07:59:53.215Z",
+   "error": "shopify hype.com.co:lanzamientos: HTTP 429"
+  },
+  "shopify:invincible.com.tw": {
+   "ok": true,
+   "elementos": 5,
+   "ultimo_ok": "2026-12-26T07:56:53.132Z",
+   "error": "shopify invincible.com.tw: HTTP 429"
+  },
+  "shopify:jdsports.ca": {
+   "ok": true,
+   "elementos": 42,
+   "ultimo_ok": "2026-12-26T08:00:41.193Z",
+   "error": "shopify jdsports.ca: HTTP 429"
+  },
+  "shopify:juicestore.com": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T07:55:05.102Z",
+   "error": "shopify juicestore.com: HTTP 429"
+  },
+  "shopify:kickslab.com": {
+   "ok": true,
+   "elementos": 38,
+   "ultimo_ok": "2026-12-26T07:55:41.504Z",
+   "error": "shopify kickslab.com: HTTP 429"
+  },
+  "shopify:kith.com:drawings": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:04:25.340Z",
+   "error": "shopify kith.com:drawings: HTTP 429"
+  },
+  "shopify:lapstoneandhammer.com:releases": {
+   "ok": true,
+   "elementos": 6,
+   "ultimo_ok": "2026-12-26T08:04:37.228Z",
+   "error": "shopify lapstoneandhammer.com:releases: HTTP 429"
+  },
+  "shopify:limitededt.com": {
+   "ok": true,
+   "elementos": 14,
+   "ultimo_ok": "2026-12-26T07:56:29.128Z",
+   "error": "shopify limitededt.com: HTTP 429"
+  },
+  "shopify:lustmexico.com": {
+   "ok": true,
+   "elementos": 2,
+   "ultimo_ok": "2026-12-26T08:00:05.146Z",
+   "error": "shopify lustmexico.com: HTTP 429"
+  },
+  "shopify:nakedcph.com": {
+   "ok": true,
+   "elementos": 19,
+   "ultimo_ok": "2026-12-26T07:58:05.193Z",
+   "error": "shopify nakedcph.com: HTTP 429"
+  },
+  "shopify:nomadshop.net": {
+   "ok": true,
+   "elementos": 22,
+   "ultimo_ok": "2026-12-26T08:01:17.263Z",
+   "error": "shopify nomadshop.net: HTTP 429"
+  },
+  "shopify:notre-shop.com": {
+   "ok": true,
+   "elementos": 18,
+   "ultimo_ok": "2026-12-26T08:04:49.291Z",
+   "error": "shopify notre-shop.com: HTTP 429"
+  },
+  "shopify:nrml.ca": {
+   "ok": true,
+   "elementos": 20,
+   "ultimo_ok": "2026-12-26T08:01:30.764Z",
+   "error": "shopify nrml.ca: HTTP 429"
+  },
+  "shopify:oneblockdown.com:release": {
+   "ok": true,
+   "elementos": 34,
+   "ultimo_ok": "2026-12-26T07:59:05.247Z",
+   "error": "shopify oneblockdown.com:release: HTTP 429"
+  },
+  "shopify:onenessboutique.com:raffles": {
+   "ok": true,
+   "elementos": 3,
+   "ultimo_ok": "2026-12-26T08:05:01.277Z",
+   "error": "shopify onenessboutique.com:raffles: HTTP 429"
+  },
+  "shopify:overkillshop.com:raffle": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T07:57:53.065Z",
+   "error": "shopify overkillshop.com:raffle: HTTP 429"
+  },
+  "shopify:packershoes.com": {
+   "ok": true,
+   "elementos": 22,
+   "ultimo_ok": "2026-12-26T08:05:13.349Z",
+   "error": "shopify packershoes.com: HTTP 429"
+  },
+  "shopify:patta.nl": {
+   "ok": true,
+   "elementos": 48,
+   "ultimo_ok": "2026-12-26T07:59:29.197Z",
+   "error": "shopify patta.nl: HTTP 429"
+  },
+  "shopify:raffles.afew-store.com": {
+   "ok": true,
+   "elementos": 29,
+   "ultimo_ok": "2026-12-26T07:57:05.267Z",
+   "error": "shopify raffles.afew-store.com: HTTP 429"
+  },
+  "shopify:reebok.com": {
+   "ok": true,
+   "elementos": 42,
+   "ultimo_ok": "2026-12-26T08:02:13.340Z",
+   "error": "shopify reebok.com: HTTP 429"
+  },
+  "shopify:renarts.com:release-draws": {
+   "ok": true,
+   "elementos": 50,
+   "ultimo_ok": "2026-12-26T08:05:25.397Z",
+   "error": "shopify renarts.com:release-draws: HTTP 429"
+  },
+  "shopify:rezetstore.com:releases": {
+   "ok": true,
+   "elementos": 1,
+   "ultimo_ok": "2026-12-26T07:58:17.122Z",
+   "error": "shopify rezetstore.com:releases: HTTP 429"
+  },
+  "shopify:shoepalace.com": {
+   "ok": true,
+   "elementos": 39,
+   "ultimo_ok": "2026-12-26T08:05:37.323Z",
+   "error": "shopify shoepalace.com: HTTP 429"
+  },
+  "shopify:shopnicekicks.com": {
+   "ok": true,
+   "elementos": 46,
+   "ultimo_ok": "2026-12-26T08:05:49.446Z",
+   "error": "shopify shopnicekicks.com: HTTP 429"
+  },
+  "shopify:size.ca": {
+   "ok": true,
+   "elementos": 45,
+   "ultimo_ok": "2026-12-26T08:01:44.523Z",
+   "error": "shopify size.ca: HTTP 429"
+  },
+  "shopify:slamjam.com:drops": {
+   "ok": true,
+   "elementos": 50,
+   "ultimo_ok": "2026-12-26T07:59:17.239Z",
+   "error": "shopify slamjam.com:drops: HTTP 429"
+  },
+  "shopify:sneakerpolitics.com:releases": {
+   "ok": true,
+   "elementos": 2,
+   "ultimo_ok": "2026-12-26T08:06:01.266Z",
+   "error": "shopify sneakerpolitics.com:releases: HTTP 429"
+  },
+  "shopify:sneakersnstuff.com:upcoming-releases": {
+   "ok": true,
+   "elementos": 6,
+   "ultimo_ok": "2026-12-26T07:56:17.065Z",
+   "error": "shopify sneakersnstuff.com:upcoming-releases: HTTP 429"
+  },
+  "shopify:socialstatuspgh.com": {
+   "ok": true,
+   "elementos": 18,
+   "ultimo_ok": "2026-12-26T08:06:13.303Z",
+   "error": "shopify socialstatuspgh.com: HTTP 429"
+  },
+  "shopify:solestop.com": {
+   "ok": true,
+   "elementos": 8,
+   "ultimo_ok": "2026-12-26T08:02:01.330Z",
+   "error": "shopify solestop.com: HTTP 429"
+  },
+  "shopify:solewhat.com": {
+   "ok": true,
+   "elementos": 6,
+   "ultimo_ok": "2026-12-26T07:56:41.179Z",
+   "error": "shopify solewhat.com: HTTP 429"
+  },
+  "shopify:store.unionlosangeles.com:new-releases": {
+   "ok": true,
+   "elementos": 25,
+   "ultimo_ok": "2026-12-26T08:06:38.977Z",
+   "error": "shopify store.unionlosangeles.com:new-releases: HTTP 429"
+  },
+  "shopify:superkicks.in": {
+   "ok": true,
+   "elementos": 27,
+   "ultimo_ok": "2026-12-26T07:55:29.144Z",
+   "error": "shopify superkicks.in: HTTP 429"
+  },
+  "shopify:titan22.com": {
+   "ok": true,
+   "elementos": 36,
+   "ultimo_ok": "2026-12-26T07:56:05.409Z",
+   "error": "shopify titan22.com: HTTP 429"
+  },
+  "shopify:undefeated.com": {
+   "ok": true,
+   "elementos": 18,
+   "ultimo_ok": "2026-12-26T08:06:25.321Z",
+   "error": "shopify undefeated.com: HTTP 429"
+  },
+  "shopify:undefeated.jp": {
+   "ok": true,
+   "elementos": 8,
+   "ultimo_ok": "2026-12-26T07:55:53.688Z",
+   "error": "shopify undefeated.jp: HTTP 429"
+  },
+  "shopify:upthereathletics.com:launches": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T07:54:53.053Z",
+   "error": "shopify upthereathletics.com:launches: HTTP 429"
+  },
+  "shopify:wishatl.com:latest-release": {
+   "ok": false,
+   "elementos": 19,
+   "ultimo_ok": "2026-12-21T08:06:48.777Z",
+   "error": "shopify wishatl.com:latest-release: HTTP 401"
+  },
+  "shopify:xhibition.co": {
+   "ok": true,
+   "elementos": 8,
+   "ultimo_ok": "2026-12-26T08:07:02.905Z",
+   "error": "shopify xhibition.co: HTTP 429"
+  },
+  "sneakerfiles": {
+   "ok": true,
+   "elementos": 148,
+   "ultimo_ok": "2026-12-26T08:25:02.202Z"
+  },
+  "sneakerjagers": {
+   "ok": true,
+   "elementos": 15,
+   "ultimo_ok": "2026-12-26T08:31:24.034Z",
+   "error": "sneakerjagers nl: sin respuesta (TimeoutError)"
+  },
+  "sneakernews": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T08:27:53.432Z"
+  },
+  "sorteos": {
+   "ok": true,
+   "elementos": 0,
+   "ultimo_ok": "2026-12-26T07:05:43.171Z"
+  }
+ },
+ "origen": "vigilante"
+}

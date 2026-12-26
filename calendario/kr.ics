@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases KR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IO6261001-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART:20261225T010000Z
+DTEND:20261225T013000Z
+SUMMARY:코비 6 프로트로 (IO6261-001)
+DESCRIPTION:239000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/kobe-
+ 6-protro-black-and-venom-green-kr
+URL:https://www.nike.com/kr/launch/t/kobe-6-protro-black-and-venom-green-k
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:IV6307001-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:코비 6 (IV6307-001)
+DESCRIPTION:149000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/kobe-
+ 6-protro-black-and-venom-green-kr
+URL:https://www.nike.com/kr/launch/t/kobe-6-protro-black-and-venom-green-k
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:MTR4536RETAIL-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Mountain Research by A.M. x wander .etc Wannabe Hiker Shoes (MTR45
+ 36-RETAIL)
+DESCRIPTION:Brown\n41.8 JPY
+END:VEVENT
+BEGIN:VEVENT
+UID:JA3588200-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART:20261226T010000Z
+DTEND:20261226T013000Z
+SUMMARY:에어 조던 4 레트로 OG (JA3588-200)
+DESCRIPTION:419000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/air-j
+ ordan-4-bin-23-wild-wild-west
+URL:https://www.nike.com/kr/launch/t/air-jordan-4-bin-23-wild-wild-west
+END:VEVENT
+BEGIN:VEVENT
+UID:IQ9951002-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART:20261230T010000Z
+DTEND:20261230T013000Z
+SUMMARY:나이키 샥스 R419 x 코르테이즈 (IQ9951-002)
+DESCRIPTION:249000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/shox-
+ r419-corteiz-black-and-university-red
+URL:https://www.nike.com/kr/launch/t/shox-r419-corteiz-black-and-universit
+ y-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0391500-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Nike LeBron 24 “Year of the Goat” (IX0391-500)
+DESCRIPTION:Spiritual Purple/Saturn Gold-College Red-Sail\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IR1111600-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Jordan Luka 6 “Rojo” (IR1111-600)
+DESCRIPTION:Infrared 23/Picante Red/Black\n140 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF9225001-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART:20270102T010000Z
+DTEND:20270102T013000Z
+SUMMARY:에어 조던 8 레트로 (JF9225-001)
+DESCRIPTION:269000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/air-j
+ ordan-8-black-and-tour-yellow
+URL:https://www.nike.com/kr/launch/t/air-jordan-8-black-and-tour-yellow
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0198001-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART:20270102T010000Z
+DTEND:20270102T013000Z
+SUMMARY:에어 조던 3 레트로 (IX0198-001)
+DESCRIPTION:329000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/air-j
+ ordan-3-black-and-fire-red
+URL:https://www.nike.com/kr/launch/t/air-jordan-3-black-and-fire-red
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8559010-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Air Jordan “23:00 JST” Pack (JA8559-010)
+DESCRIPTION:Black/Medium Ash\, Black/Varsity Red\n23.65 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8562010-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Air Jordan “23:00 JST” Pack (JA8562-010)
+DESCRIPTION:Black/Medium Ash\, Black/Varsity Red\n23.65 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA7533400-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Paris Saint-Germain x Nike Air Force 1 Low “Midnight Navy” (JA7533
+ -400)
+DESCRIPTION:Midnight Navy/Iron Grey/Metallic Silver\n125 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ6660500-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:Nike Air Bakin High "Phoenix Suns" (JJ6660-500)
+DESCRIPTION:Electro Purple/Black-Total Orange\n170 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF4136600-kr@sneakershelf
+DTSTAMP:20261226T085032Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Nike Air Foamposite One “Realtree Camo” (JF4136-600)
+DESCRIPTION:Pink Grapefruit/Black\n250 USD
+END:VEVENT
+END:VCALENDAR

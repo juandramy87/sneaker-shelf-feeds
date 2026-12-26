@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases SG
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IO6261001-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Kobe 6 Protro (IO6261-001)
+DESCRIPTION:269 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/kobe-6-p
+ rotro-black-and-venom-green
+URL:https://www.nike.com/sg/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:IV6307001-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Kobe 6 (IV6307-001)
+DESCRIPTION:169 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/kobe-6-p
+ rotro-black-and-venom-green
+URL:https://www.nike.com/sg/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:MTR4536RETAIL-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Mountain Research by A.M. x wander .etc Wannabe Hiker Shoes (MTR45
+ 36-RETAIL)
+DESCRIPTION:Brown\n41.8 JPY
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0391500-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Nike LeBron 24 “Year of the Goat” (IX0391-500)
+DESCRIPTION:Spiritual Purple/Saturn Gold-College Red-Sail\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ5398600-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART:20270101T040000Z
+DTEND:20270101T043000Z
+SUMMARY:Nike Blazy Canvas · Men's Shoes (IZ5398-600)
+DESCRIPTION:149 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/blazy-ca
+ nvas-white-and-dark-team-red
+URL:https://www.nike.com/sg/launch/t/blazy-canvas-white-and-dark-team-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ5398200-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART:20270101T040000Z
+DTEND:20270101T043000Z
+SUMMARY:Nike Blazy Canvas · Men's Shoes (IZ5398-200)
+DESCRIPTION:149 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/blazy-ca
+ nvas-baroque-brown-and-gum-medium-brown
+URL:https://www.nike.com/sg/launch/t/blazy-canvas-baroque-brown-and-gum-me
+ dium-brown
+END:VEVENT
+BEGIN:VEVENT
+UID:JA4475500-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART:20270101T040000Z
+DTEND:20270101T043000Z
+SUMMARY:LeBron XXIV 'Lunar New Year' (JA4475-500)
+DESCRIPTION:239 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/lebron-x
+ xiv-lunar-new-year-university-red-and-metallic-gold
+URL:https://www.nike.com/sg/launch/t/lebron-xxiv-lunar-new-year-university
+ -red-and-metallic-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:IR1111600-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Jordan Luka 6 “Rojo” (IR1111-600)
+DESCRIPTION:Infrared 23/Picante Red/Black\n140 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0198001-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART:20270102T020000Z
+DTEND:20270102T023000Z
+SUMMARY:Air Jordan 3 Retro (IX0198-001)
+DESCRIPTION:359 SGD\nNike SNKRS: https://www.nike.com/sg/launch/t/air-jord
+ an-3-black-and-fire-red-1
+URL:https://www.nike.com/sg/launch/t/air-jordan-3-black-and-fire-red-1
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8559010-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Air Jordan “23:00 JST” Pack (JA8559-010)
+DESCRIPTION:Black/Medium Ash\, Black/Varsity Red\n23.65 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8562010-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:Air Jordan “23:00 JST” Pack (JA8562-010)
+DESCRIPTION:Black/Medium Ash\, Black/Varsity Red\n23.65 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JA7533400-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Paris Saint-Germain x Nike Air Force 1 Low “Midnight Navy” (JA7533
+ -400)
+DESCRIPTION:Midnight Navy/Iron Grey/Metallic Silver\n125 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ6660500-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:Nike Air Bakin High "Phoenix Suns" (JJ6660-500)
+DESCRIPTION:Electro Purple/Black-Total Orange\n170 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF4136600-sg@sneakershelf
+DTSTAMP:20261226T085033Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Nike Air Foamposite One “Realtree Camo” (JF4136-600)
+DESCRIPTION:Pink Grapefruit/Black\n250 USD
+END:VEVENT
+END:VCALENDAR

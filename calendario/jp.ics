@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases JP
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:IO6261001-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:コービー 6 プロトロ (IO6261-001)
+DESCRIPTION:26950 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/kobe-6
+ -protro-black-and-venom-green
+URL:https://www.nike.com/jp/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:IV6307001-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:コービー 6 (IV6307-001)
+DESCRIPTION:14850 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/kobe-6
+ -protro-black-and-venom-green
+URL:https://www.nike.com/jp/launch/t/kobe-6-protro-black-and-venom-green
+END:VEVENT
+BEGIN:VEVENT
+UID:MTR4536RETAIL-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:Mountain Research by A.M. x wander .etc Wannabe Hiker Shoes (MTR45
+ 36-RETAIL)
+DESCRIPTION:Brown\n41.8 JPY
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ9852300-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20261226T000000Z
+DTEND:20261226T003000Z
+SUMMARY:Air Force  1 '01 x A Few Good  (JJ9852-300)
+DESCRIPTION:22550 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-fo
+ rce-1-01-a-few-good-kids-galactic-jade-and-university-gold
+URL:https://www.nike.com/jp/launch/t/air-force-1-01-a-few-good-kids-galact
+ ic-jade-and-university-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:IX6373005-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:エア ジョーダン 1 レトロ HIGH OG "Metal" (IX6373-005)
+DESCRIPTION:26730 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/women-
+ s-air-jordan-1-high-og-black-and-smoke-grey-jp
+URL:https://www.nike.com/jp/launch/t/women-s-air-jordan-1-high-og-black-an
+ d-smoke-grey-jp
+END:VEVENT
+BEGIN:VEVENT
+UID:IQ9951002-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20261230T000000Z
+DTEND:20261230T003000Z
+SUMMARY:ナイキ ショックス R419 x コーテイズ (IQ9951-002)
+DESCRIPTION:31350 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/shox-r
+ 419-corteiz-black-and-university-red
+URL:https://www.nike.com/jp/launch/t/shox-r419-corteiz-black-and-universit
+ y-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0391500-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Nike LeBron 24 “Year of the Goat” (IX0391-500)
+DESCRIPTION:Spiritual Purple/Saturn Gold-College Red-Sail\n215 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IR1111600-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Jordan Luka 6 “Rojo” (IR1111-600)
+DESCRIPTION:Infrared 23/Picante Red/Black\n140 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0198001-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20270102T000000Z
+DTEND:20270102T003000Z
+SUMMARY:エア ジョーダン 3 レトロ (IX0198-001)
+DESCRIPTION:37950 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-3-black-and-fire-red
+URL:https://www.nike.com/jp/launch/t/air-jordan-3-black-and-fire-red
+END:VEVENT
+BEGIN:VEVENT
+UID:JF9225001-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20270102T000000Z
+DTEND:20270102T003000Z
+SUMMARY:エア ジョーダン 8 レトロ (JF9225-001)
+DESCRIPTION:31350 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-8-black-and-tour-yellow
+URL:https://www.nike.com/jp/launch/t/air-jordan-8-black-and-tour-yellow
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8559010-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:エア ジョーダン 1 レトロ LOW OG (JA8559-010)
+DESCRIPTION:Black/Medium Ash\, Black/Varsity Red\n23650 JPY\nNike SNKRS: h
+ ttps://www.nike.com/jp/launch/t/air-jordan-1-low-og-black-and-medium-ash
+URL:https://www.nike.com/jp/launch/t/air-jordan-1-low-og-black-and-medium-
+ ash
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8562010-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:エア ジョーダン 12 レトロ "Motorsport" (JA8562-010)
+DESCRIPTION:Black/Medium Ash\, Black/Varsity Red\n34100 JPY\nNike SNKRS: h
+ ttps://www.nike.com/jp/launch/t/air-jordan-12-motorsport-black-and-varsity
+ -red
+URL:https://www.nike.com/jp/launch/t/air-jordan-12-motorsport-black-and-va
+ rsity-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4517300-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:ナイキ エア マックス ゴードーム LOW  (IV4517-300)
+DESCRIPTION:26400 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-ma
+ x-goadome-low-cosmic-bonsai
+URL:https://www.nike.com/jp/launch/t/air-max-goadome-low-cosmic-bonsai
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0206001-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:エア ジョーダン 14 レトロ "Chartreuse" (IX0206-001)
+DESCRIPTION:31350 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-14-chartreuse
+URL:https://www.nike.com/jp/launch/t/air-jordan-14-chartreuse
+END:VEVENT
+BEGIN:VEVENT
+UID:JA7533400-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Paris Saint-Germain x Nike Air Force 1 Low “Midnight Navy” (JA7533
+ -400)
+DESCRIPTION:Midnight Navy/Iron Grey/Metallic Silver\n125 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JJ6660500-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:Nike Air Bakin High "Phoenix Suns" (JJ6660-500)
+DESCRIPTION:Electro Purple/Black-Total Orange\n170 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF4136600-jp@sneakershelf
+DTSTAMP:20261226T085030Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Nike Air Foamposite One “Realtree Camo” (JF4136-600)
+DESCRIPTION:Pink Grapefruit/Black\n250 USD
+END:VEVENT
+END:VCALENDAR
