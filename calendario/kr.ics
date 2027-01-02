@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases KR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:LB9018-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:JAH JAH x adidas Harden Vol. 11 (LB9018)
+DESCRIPTION:Core Black/Team Collegiate Red-Yellow\n160 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B482100-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:ASICS GEL-DS TRAINER SP (1203B482-100)
+DESCRIPTION:White\, Olive\n130 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B482020-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:ASICS GEL-DS TRAINER SP (1203B482-020)
+DESCRIPTION:White\, Olive\n130 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:UADWBBK-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:New Balance Made in UK Allerdale "Black Leather" (UADWBBK)
+DESCRIPTION:Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:VN000E8VBPT-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Vans Premium Old Skool 36 (VN000E8VBPT)
+DESCRIPTION:Black/Marshmallow\, Triple Black\n14.41 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:VN000E8VGDY-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Vans Premium Old Skool 36 (VN000E8VGDY)
+DESCRIPTION:Black/Marshmallow\, Triple Black\n14.41 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IM4135101-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Nike Ja 4 “Triple White” (IM4135-101)
+DESCRIPTION:White/Cobalt Bliss\n130 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:41036601-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:PUMA Speedcat “Year of the Goat” (410366-01)
+DESCRIPTION:Aubergine/Alpine Snow\n110 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:JF9225001-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:에어 조던 8 레트로 (JF9225-001)
+DESCRIPTION:269000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/air-j
+ ordan-8-black-and-tour-yellow
+URL:https://www.nike.com/kr/launch/t/air-jordan-8-black-and-tour-yellow
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0198001-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:에어 조던 3 레트로 (IX0198-001)
+DESCRIPTION:329000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/air-j
+ ordan-3-black-and-fire-red
+URL:https://www.nike.com/kr/launch/t/air-jordan-3-black-and-fire-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ5398600-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART:20270106T010000Z
+DTEND:20270106T013000Z
+SUMMARY:나이키 블레이지 캔버스 · 남성 신발 (IZ5398-600)
+DESCRIPTION:129000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/blazy
+ -canvas-white-and-dark-team-red
+URL:https://www.nike.com/kr/launch/t/blazy-canvas-white-and-dark-team-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ5398200-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART:20270106T010000Z
+DTEND:20270106T013000Z
+SUMMARY:나이키 블레이지 캔버스 · 남성 신발 (IZ5398-200)
+DESCRIPTION:129000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/blazy
+ -canvas-baroque-brown-and-gum-medium-brown
+URL:https://www.nike.com/kr/launch/t/blazy-canvas-baroque-brown-and-gum-me
+ dium-brown
+END:VEVENT
+BEGIN:VEVENT
+UID:IZ5398400-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART:20270106T010000Z
+DTEND:20270106T013000Z
+SUMMARY:나이키 블레이지 캔버스 · 남성 신발 (IZ5398-400)
+DESCRIPTION:129000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/blazy
+ -canvas-college-navy-and-sail
+URL:https://www.nike.com/kr/launch/t/blazy-canvas-college-navy-and-sail
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4517300-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART:20270106T010000Z
+DTEND:20270106T013000Z
+SUMMARY:나이키 에어맥스 고아돔 로우  (IV4517-300)
+DESCRIPTION:229000 KRW\nNike SNKRS: https://www.nike.com/kr/launch/t/air-m
+ ax-goadome-low-cosmic-bonsai
+URL:https://www.nike.com/kr/launch/t/air-max-goadome-low-cosmic-bonsai
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1792300-kr@sneakershelf
+DTSTAMP:20270102T065040Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:Nike Kobe 5 Protro “Pine Green and Vast Grey” (JF1792-300)
+DESCRIPTION:200 USD
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Shelf//Lanzamientos//ES
+X-WR-CALNAME:Sneaker releases JP
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:LB9018-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:JAH JAH x adidas Harden Vol. 11 (LB9018)
+DESCRIPTION:Core Black/Team Collegiate Red-Yellow\n160 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B482100-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:ASICS GEL-DS TRAINER SP (1203B482-100)
+DESCRIPTION:White\, Olive\n130 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:1203B482020-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:ASICS GEL-DS TRAINER SP (1203B482-020)
+DESCRIPTION:White\, Olive\n130 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:UADWBBK-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:New Balance Made in UK Allerdale "Black Leather" (UADWBBK)
+DESCRIPTION:Black\n250 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:VN000E8VBPT-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Vans Premium Old Skool 36 (VN000E8VBPT)
+DESCRIPTION:Black/Marshmallow\, Triple Black\n14.41 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:VN000E8VGDY-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Vans Premium Old Skool 36 (VN000E8VGDY)
+DESCRIPTION:Black/Marshmallow\, Triple Black\n14.41 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IM4135101-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Nike Ja 4 “Triple White” (IM4135-101)
+DESCRIPTION:White/Cobalt Bliss\n130 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:41036601-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:PUMA Speedcat “Year of the Goat” (410366-01)
+DESCRIPTION:Aubergine/Alpine Snow\n110 USD
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0198001-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:エア ジョーダン 3 レトロ (IX0198-001)
+DESCRIPTION:37950 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-3-black-and-fire-red
+URL:https://www.nike.com/jp/launch/t/air-jordan-3-black-and-fire-red
+END:VEVENT
+BEGIN:VEVENT
+UID:JF9225001-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:エア ジョーダン 8 レトロ (JF9225-001)
+DESCRIPTION:31350 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-8-black-and-tour-yellow
+URL:https://www.nike.com/jp/launch/t/air-jordan-8-black-and-tour-yellow
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8559010-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:エア ジョーダン 1 レトロ LOW OG (JA8559-010)
+DESCRIPTION:23650 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-1-low-og-black-and-medium-ash
+URL:https://www.nike.com/jp/launch/t/air-jordan-1-low-og-black-and-medium-
+ ash
+END:VEVENT
+BEGIN:VEVENT
+UID:JA8562010-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:エア ジョーダン 12 レトロ "Motorsport" (JA8562-010)
+DESCRIPTION:34100 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-12-motorsport-black-and-varsity-red
+URL:https://www.nike.com/jp/launch/t/air-jordan-12-motorsport-black-and-va
+ rsity-red
+END:VEVENT
+BEGIN:VEVENT
+UID:IV4517300-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:ナイキ エア マックス ゴードーム LOW  (IV4517-300)
+DESCRIPTION:26400 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-ma
+ x-goadome-low-cosmic-bonsai
+URL:https://www.nike.com/jp/launch/t/air-max-goadome-low-cosmic-bonsai
+END:VEVENT
+BEGIN:VEVENT
+UID:IX0206001-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART:20270109T000000Z
+DTEND:20270109T003000Z
+SUMMARY:エア ジョーダン 14 レトロ "Chartreuse" (IX0206-001)
+DESCRIPTION:31350 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-14-chartreuse
+URL:https://www.nike.com/jp/launch/t/air-jordan-14-chartreuse
+END:VEVENT
+BEGIN:VEVENT
+UID:IU3188001-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART:20270116T000000Z
+DTEND:20270116T003000Z
+SUMMARY:エア ジョーダン 3 G "Black Cement" (IU3188-001)
+DESCRIPTION:33000 JPY\nNike SNKRS: https://www.nike.com/jp/launch/t/air-jo
+ rdan-3-g-black-cement
+URL:https://www.nike.com/jp/launch/t/air-jordan-3-g-black-cement
+END:VEVENT
+BEGIN:VEVENT
+UID:JF1792300-jp@sneakershelf
+DTSTAMP:20270102T065039Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:Nike Kobe 5 Protro “Pine Green and Vast Grey” (JF1792-300)
+DESCRIPTION:200 USD
+END:VEVENT
+END:VCALENDAR
